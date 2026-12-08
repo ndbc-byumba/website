@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groupe Scolaire Notre Dame du Bon Conseil - Byumba, Rwanda</title>
+  <meta name="description" content="Prototype website for Groupe Scolaire Notre Dame du Bon Conseil, a premium educational institution in Byumba, Gicumbi District, Rwanda">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="noindex, nofollow">
+</head>
+<body lang="en">
+
+  <!-- Language Switcher -->
+  <div class="language-switcher" aria-label="Select language">
+    <button class="lang-btn" id="lang-en" aria-checked="true" onclick="setLanguage('en')">EN</button>
+    <button class="lang-btn" id="lang-fr" aria-checked="false" onclick="setLanguage('fr')">FR</button>
+  </div>
+
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="navbar-container">
+      <a href="#home" class="navbar-logo">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+          <circle cx="4" cy="4" r="2" fill="currentColor"/>
+          <path d="M16 16l-4-4m0 0l-4 4m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+        </svg>
+        <span>Notre Dame du Bon Conseil</span>
+      </a>
+      <ul class="navbar-links" aria-label="Primary navigation">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#life">School Life</a></li>
+        <li><a href="#facilities">Facilities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="navbar-actions">
+        <a href="#admissions" class="btn btn-navbar">Discover School</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+   <!-- Hero Section -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-container">
+
+    <div class="hero-content">
+      <h1 id="hero-title">
+        Groupe Scolaire Notre Dame du Bon Conseil
+      </h1>
+
+      <p class="hero-subtitle" id="hero-subtitle">
+        Striving for Academic Excellence and Discipline.<br>
+        Located  in Byumba,
+        Gicumbi District, Rwanda
+      </p>
+
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary" id="hero-btn-discover">
+          Discover Our School
+        </a>
+
+        <a href="#admissions" class="btn btn-secondary" id="hero-btn-admissions">
+          Admissions
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <img
+        src="assets/images/events/Screenshot_2026-12-07_19-30-10.png"
+        alt="Students and staff at GS Notre Dame du Bon Conseil Yumba"
+        class="hero-photo"
+        loading="eager"
+      />
+    </div>
+
+  </div>
+</section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="section-header">
+        <span class="section-badge" id="about-badge">About</span>
+        <h2 id="about-title">About the School</h2>
+      </div>
+      <div class="about-container">
+        <div class="about-content">
+          <h3 id="mission-title">Mission</h3>
+          <p id="mission-text">Discover the school's educational mission, values and commitment to student development.</p>
+
+          <h3 id="vision-title">Vision</h3>
+          <p id="vision-text">Learn about the school's aspirations and its vision for the future of education.</p>
+
+          <h3 id="philosophy-title">Educational Philosophy</h3>
+          <p id="philosophy-text">Explore the school's approach to academic excellence, personal development, discipline and community engagement.</p>
+        </div>
+        <div class="about-image">
+          <img
+    src="assets/images/school/Screenshot_2026-12-07_19-30-30.png"
+    alt="School activity at GS Notre Dame du Bon Conseil Byumba"
+    loading="lazy"
+  />
+</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section class="section" id="academics">
+      <div class="section-header">
+        <span class="section-badge" id="academics-badge">Academics</span>
+        <h2 id="academics-title">Academic Programmes</h2>
+      </div>
+      <div class="academics-container">
+        <div class="academic-card">
+          <div class="card-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3>Primary</h3>
+          <p>Classes P1–P6, providing a strong foundation in literacy, numeracy, mathematics, science and languages, while developing essential learning skills.</p>
+        </div>
+        <div class="academic-card">
+          <div class="card-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3>Lower Secondary Education</h3>
+          <p>Classes S1–S3, building broad academic knowledge and preparing learners for advanced secondary studies or technical and vocational pathways.</p>
+        </div>
+        <div class="academic-card">
+          <div class="card-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3>Upper Secondary Education</h3>
+          <p>Upper Secondary
+
+Specialized learning pathways in Mathematics and Sciences, Arts and Humanities, and Languages, preparing learners for higher education and future careers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- School Life Section -->
+    <section class="section" id="life">
+      <div class="section-header">
+        <span class="section-badge" id="life-badge">School Life</span>
+        <h2 id="life-title">Student Experience</h2>
+      </div>
+      <div class="life-container">
+        <div class="life-card">
+          <div class="life-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+              <path d="M9 18v6m3-3v6m-3-3h6m-3-3H3m12 0a9 9 0 11-18 0 9 9 0 1118 0"/>
+            </svg>
+          </div>
+          <h3>Extra-Curricular Activities</h3>
+          <p>Sport, music, arts and various clubs that enrich the student experience and promote holistic development.</p>
+        </div>
+        <div class="life-card">
+          <div class="life-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+              <path d="M9 18v6m3-3v6m-3-3h6m-3-3H3m12 0a9 9 0 11-18 0 9 9 0 1118 0"/>
+            </svg>
+          </div>
+          <h3>School Events</h3>
+          <p>Parent meetings, cultural days, sports days and celebrations that bring the school community together.</p>
+        </div>
+        <div class="life-card">
+          <div class="life-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+              <path d="M9 18v6m3-3v6m-3-3h6m-3-3H3m12 0a9 9 0 11-18 0 9 9 0 1118 0"/>
+            </svg>
+          </div>
+          <h3>Learning Environment</h3>
+          <p>Facilities designed to foster collaboration, creativity and active engagement in all programmes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="section" id="facilities">
+      <div class="section-header">
+        <span class="section-badge" id="facilities-badge">Facilities</span>
+        <h2 id="facilities-title">Facilities</h2>
+      </div>
+      <div class="facilities-container">
+        <div class="facility-card">
+          <div class="facility-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7"/>
+              <rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/>
+              <path d="M9 18v6m3-3v6m-3-3h6m-3-3H3"/>
+            </svg>
+          </div>
+          <h3>Classrooms</h3>
+          <p>15 modern classrooms with interactive boards, natural lighting and adequate ventilation for optimal learning environments.</p>
+        </div>
+        <div class="facility-card">
+          <div class="facility-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+              <path d="M9 18v6m3-3v6m-3-3h6m-3-3H3"/>
+            </svg>
+          </div>
+          <h3>Science Laboratories</h3>
+          <p>Fully equipped physics, chemistry and biology laboratories for practical experimentation and scientific discovery.</p>
+        </div>
+        <div class="facility-card">
+          <div class="facility-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+              <path d="M9 18v6m3-3v6m-3-3h6m-3-3H3"/>
+            </svg>
+          </div>
+          <h3>Library</h3>
+          <p>Complete library with printed and digital resources, quiet reading spaces and research support.</p>
+        </div>
+        <div class="facility-card">
+          <div class="facility-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+              <circle cx="4" cy="4" r="2" fill="currentColor"/>
+              <path d="M9 18v6m3-3v6m-3-3h6m-3-3H3"/>
+            </svg>
+          </div>
+          <h3>Sports Complex</h3>
+          <p>Football, basketball and athletics grounds plus covered gymnasium for physical education and competitions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section" id="gallery">
+      <div class="section-header">
+        <span class="section-badge" id="gallery-badge">Gallery</span>
+        <h2 id="gallery-title">School Life</h2>
+      </div>
+      <div class="gallery-container">
+        <!-- Gallery images will be populated locally -->
+        <div class="gallery-item">
+  <img
+    src="assets/images/activities/Screenshot_2026-12-07_19-28-41.png"
+    alt="School activity at GS Notre Dame du Bon Conseil Byumba"
+    loading="lazy"
+  />
+</div>
+        <img
+    src="assets/images/events/Screenshot_2026-12-07_19-34-55.png"
+    alt="School activity at GS Notre Dame du Bon Conseil Byumba"
+    loading="lazy"
+  />
+</div>
+        <img
+    src="assets/images/classrooms/Screenshot_2026-12-07_19-28-22.png"
+    alt="School activity at GS Notre Dame du Bon Conseil Byumba"
+    loading="lazy"
+  />
+</div>
+        <img
+    src="assets/images/school/Screenshot_2026-12-07_19-30-30.png"
+    alt="School activity at GS Notre Dame du Bon Conseil Byumba"
+    loading="lazy"
+  />
+</div>
+<img
+    src="assets/images/events/Screenshot_2026-12-07_19-35-17.png"
+    alt="School activity at GS Notre Dame du Bon Conseil Byumba"
+    loading="lazy"
+  />
+</div>
+      </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section class="section" id="admissions">
+      <div class="section-header">
+        <span class="section-badge" id="admissions-badge">Admissions</span>
+        <h2 id="admissions-title">Admissions</h2>
+      </div>
+      <div class="admissions-container">
+        <div class="admissions-info">
+          <h3>Admission Process</h3>
+          <p>Families interested in enrolling their children are invited to contact <br>the school administration for information about the admission process, available places, <br>required documents and applicable procedures.
+
+The school administration will provide guidance<br> on the necessary steps for completing registration.</p>
+
+          <h3>Important Dates</h3>
+          <p>Admission periods and registration deadlines are determined by the school administration.<br>
+
+For information about current admission opportunities, <br>application deadlines and the academic calendar,<br> please contact the school office.</p>
+        </div>
+        <div class="admissions-form">
+          <h3>Information Request</h3>
+          <form aria-live="polite">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="level">School Level</label>
+              <select id="level" required>
+                <option value="">Select level</option>
+                <option value="primary">Primary</option>
+                <option value="secondary">Secondary</option>
+                <option value="sixth-form">Sixth Form</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="3" placeholder="Your question or comment"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="section-header">
+        <span class="section-badge" id="contact-badge">Contact</span>
+        <h2 id="contact-title">Contact Us</h2>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <p><strong>Address:</strong> Byumba, Gicumbi District, Rwanda</p>
+          <p><strong>Phone:</strong> +250 788 123 456</p>
+          <p><strong>Email:</strong> info@ndbc.rw</p>
+
+          <h3>Opening Hours</h3>
+          <p>Monday - Friday: 7:30 - 16:30</p>
+          <p>Saturday: 8:00 - 12:00</p>
+          <p>Sunday: Closed</p>
+        </div>
+        <div class="contact-map">
+          <svg width="100%" height="300" viewBox="0 0 800 300" fill="#f8f9fa" aria-label="Map location - Groupe Scolaire Notre Dame du Bon Conseil, Byumba, Rwanda">
+            <rect width="800" height="300" fill="#e9ecef"/>
+            <g fill="#2c3e50">
+              <circle cx="400" cy="150" r="10" fill="#34495e"/>
+              <text x="400" y="210" text-anchor="middle" fill="#7f8c8d" font-size="14" dy=".3em">Notre Dame du Bon Conseil</text>
+              <text x="400" y="230" text-anchor="middle" fill="#7f8c8d" font-size="12" dy=".3em">Byumba, Gicumbi, Rwanda</text>
+            </g>
+          </svg>
+          <p><em>Static map - interactive map would require external services</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" aria-label="Site footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M12 2v4l6 6m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+          <circle cx="4" cy="4" r="2" fill="currentColor"/>
+          <path d="M16 16l-4-4m0 0l-4 4m4-4v12a8 8 0 01-16 0V6a2 2 0 012-2z"/>
+        </svg>
+        <span>Notre Dame du Bon Conseil</span>
+        <p id="footer-text">Excellence academic, faith and community in Byumba, Rwanda</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home" id="footer-home-link">Home</a></li>
+          <li><a href="#about" id="footer-about-link">About</a></li>
+          <li><a href="#academics" id="footer-academics-link">Academics</a></li>
+          <li><a href="#life" id="footer-life-link">School Life</a></li>
+          <li><a href="#facilities" id="footer-facilities-link">Facilities</a></li>
+          <li><a href="#gallery" id="footer-gallery-link">Gallery</a></li>
+          <li><a href="#admissions" id="footer-admissions-link">Admissions</a></li>
+          <li><a href="#contact" id="footer-contact-link">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p id="footer-phone">+250 788 123 456</p>
+        <p id="footer-address">Byumba, Gicumbi District, Rwanda</p>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <polygon points="23 7 16 2 2 7 2 15 7 22 15 22 7 15 7 2"/>
+            <circle cx="12" cy="12" r="4"/>
+          </svg>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            <path d="M22 2.943L18.857 9A7.966 7.966 0 0 1 12 14.37 7.966 7.966 0 0 1 5.857 9 7.966 7.966 0 0 1 2.7 5.657L5.037 2.343A4.472 4.472 0 0 1 9.5.117z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p id="footer-copyright">© 2026 Groupe Scolaire Notre Dame du Bon Conseil. All rights reserved.</p>
+      <p id="footer-prototype">Prototype design by NeonFlow - For executive presentation only</p>
+    </div>
+  </footer>
+
+  <script>
+    // Language switcher functionality
+    function setLanguage(language) {
+      const isEnglish = language === 'en';
+
+      // Update language switcher buttons
+      document.getElementById('lang-en').setAttribute('aria-checked', isEnglish);
+      document.getElementById('lang-fr').setAttribute('aria-checked', !isEnglish);
+
+      // English text content
+      const englishText = {
+        heroBadge: 'PRIVATE SCHOOL',
+        heroSubtitle: 'Academic excellence, discipline and community in Byumba, Gicumbi District, Rwanda',
+        heroBtnDiscover: 'Discover Our School',
+        heroBtnAdmissions: 'Admissions',
+        aboutBadge: 'About',
+        aboutTitle: 'About the School',
+        missionTitle: 'Mission',
+        missionText: 'To provide excellent Christian and academic education that forms well-rounded students capable of positively contributing to society while anchoring their values in faith, knowledge, and service.',
+        visionTitle: 'Vision',
+        visionText: 'To become a reference educational model in the Gicumbi region, where every student develops their unique potential within a faith-based, learning, and community service environment.',
+        philosophyTitle: 'Educational Philosophy',
+        philosophyText: 'We believe education transforms lives. Our approach combines academic rigor, character development, and community engagement, all rooted in Christian values that foster integrity, respect, and compassion.',
+        academicsBadge: 'Academics',
+        academicsTitle: 'Academic Programmes',
+        lifeBadge: 'School Life',
+        lifeTitle: 'Student Experience',
+        facilitiesBadge: 'Facilities',
+        facilitiesTitle: 'Facilities',
+        galleryBadge: 'Gallery',
+        galleryTitle: 'School Life',
+        admissionsBadge: 'Admissions',
+        admissionsTitle: 'Admissions',
+        contactBadge: 'Contact',
+        contactTitle: 'Contact Us',
+        footerText: 'Excellence academic, faith and community in Byumba, Rwanda',
+        footerPhone: '+250 788 123 456',
+        footerEmail: 'info@ndbc.rw',
+        footerAddress: 'Byumba, Gicumbi District, Rwanda',
+        footerCopyright: '© 2026 Groupe Scolaire Notre Dame du Bon Conseil. All rights reserved.',
+        footerPrototype: 'Prototype design by NeonFlow - For executive presentation only',
+        footerHomeLink: 'Home',
+        footerAboutLink: 'About',
+        footerAcademicsLink: 'Academics',
+        footerLifeLink: 'School Life',
+        footerFacilitiesLink: 'Facilities',
+        footerGalleryLink: 'Gallery',
+        footerAdmissionsLink: 'Admissions',
+        footerContactLink: 'Contact'
+      };
+
+      // French text content
+      const frenchText = {
+        heroBadge: 'ÉCOLE PRIVÉE',
+        heroSubtitle: 'Excellence académique, discipline et communauté à Byumba, District de Gicumbi, Rwanda',
+        heroBtnDiscover: 'Découvrir notre école',
+        heroBtnAdmissions: 'Inscription',
+        aboutBadge: 'À propos',
+        aboutTitle: 'À propos de l\'école',
+        missionTitle: 'Mission',
+        missionText: 'Offrir une éducation chrétienne et académique d\'excellence qui forme des étudiants équilibrés, capables de contribuer positivement à la société tout en ancrant leurs valeurs dans la foi, la connaissance et le service.',
+        visionTitle: 'Vision',
+        visionText: 'Devenir un modèle éducatif de référence dans la région de Gicumbi, où chaque élève développe son potentiel unique dans un environnement de foi, d\'apprentissage et de service communautaire.',
+        philosophyTitle: 'Philosophie Éducative',
+        philosophyText: 'Nous croyons que l\'éducation transforme des vies. Notre approche combine rigueur académique, formation caractèreuse et engagement communautaire, le tout ancré dans des valeurs chrétiennes qui favorisent l\'intégrité, le respect et la compassion.',
+        academicsBadge: 'Académiques',
+        academicsTitle: 'Programmes Éducatifs',
+        lifeBadge: 'Vie Scolaire',
+        lifeTitle: 'Expérience Étudiante',
+        facilitiesBadge: 'Installations',
+        facilitiesTitle: 'Installations',
+        galleryBadge: 'Galerie',
+        galleryTitle: 'Vie Scolaire',
+        admissionsBadge: 'Inscription',
+        admissionsTitle: 'Inscription',
+        contactBadge: 'Contact',
+        contactTitle: 'Nous Contacter',
+        footerText: 'Excellence académique, foi et communauté à Byumba, Rwanda',
+        footerPhone: '+250 788 123 456',
+        footerEmail: 'info@ndbc.rw',
+        footerAddress: 'Byumba, District de Gicumbi, Rwanda',
+        footerCopyright: '© 2026 Groupe Scolaire Notre Dame du Bon Conseil. Tous droits réservés.',
+        footerPrototype: 'Conception prototype NeonFlow - Pour présentation exécutive uniquement',
+        footerHomeLink: 'Accueil',
+        footerAboutLink: 'À propos',
+        footerAcademicsLink: 'Académiques',
+        footerLifeLink: 'Vie Scolaire',
+        footerFacilitiesLink: 'Installations',
+        footerGalleryLink: 'Galerie',
+        footerAdmissionsLink: 'Inscription',
+        footerContactLink: 'Contact'
+      };
+
+      // Apply the appropriate language text
+      if (isEnglish) {
+        document.getElementById('hero-badge').textContent = englishText.heroBadge;
+        document.getElementById('hero-subtitle').textContent = englishText.heroSubtitle;
+        document.getElementById('hero-btn-discover').textContent = englishText.heroBtnDiscover;
+        document.getElementById('hero-btn-admissions').textContent = englishText.heroBtnAdmissions;
+        document.getElementById('about-badge').textContent = englishText.aboutBadge;
+        document.getElementById('about-title').textContent = englishText.aboutTitle;
+        document.getElementById('mission-title').textContent = englishText.missionTitle;
+        document.getElementById('mission-text').textContent = englishText.missionText;
+        document.getElementById('vision-title').textContent = englishText.visionTitle;
+        document.getElementById('vision-text').textContent = englishText.visionText;
+        document.getElementById('philosophy-title').textContent = englishText.philosophyTitle;
+        document.getElementById('philosophy-text').textContent = englishText.philosophyText;
+        document.getElementById('academics-badge').textContent = englishText.academicsBadge;
+        document.getElementById('academics-title').textContent = englishText.academicsTitle;
+        document.getElementById('life-badge').textContent = englishText.lifeBadge;
+        document.getElementById('life-title').textContent = englishText.lifeTitle;
+        document.getElementById('facilities-badge').textContent = englishText.facilitiesBadge;
+        document.getElementById('facilities-title').textContent = englishText.facilitiesTitle;
+        document.getElementById('gallery-badge').textContent = englishText.galleryBadge;
+        document.getElementById('gallery-title').textContent = englishText.galleryTitle;
+        document.getElementById('admissions-badge').textContent = englishText.admissionsBadge;
+        document.getElementById('admissions-title').textContent = englishText.admissionsTitle;
+        document.getElementById('contact-badge').textContent = englishText.contactBadge;
+        document.getElementById('contact-title').textContent = englishText.contactTitle;
+        document.getElementById('footer-text').textContent = englishText.footerText;
+        document.getElementById('footer-phone').textContent = englishText.footerPhone;
+        document.getElementById('footer-email').textContent = englishText.footerEmail;
+        document.getElementById('footer-address').textContent = englishText.footerAddress;
+        document.getElementById('footer-copyright').textContent = englishText.footerCopyright;
+        document.getElementById('footer-prototype').textContent = englishText.footerPrototype;
+        // Update footer links
+        document.getElementById('footer-home-link').textContent = englishText.footerHomeLink;
+        document.getElementById('footer-about-link').textContent = englishText.footerAboutLink;
+        document.getElementById('footer-academics-link').textContent = englishText.footerAcademicsLink;
+        document.getElementById('footer-life-link').textContent = englishText.footerLifeLink;
+        document.getElementById('footer-facilities-link').textContent = englishText.footerFacilitiesLink;
+        document.getElementById('footer-gallery-link').textContent = englishText.footerGalleryLink;
+        document.getElementById('footer-admissions-link').textContent = englishText.footerAdmissionsLink;
+        document.getElementById('footer-contact-link').textContent = englishText.footerContactLink;
+      } else {
+        document.getElementById('hero-badge').textContent = frenchText.heroBadge;
+        document.getElementById('hero-subtitle').textContent = frenchText.heroSubtitle;
+        document.getElementById('hero-btn-discover').textContent = frenchText.heroBtnDiscover;
+        document.getElementById('hero-btn-admissions').textContent = frenchText.heroBtnAdmissions;
+        document.getElementById('about-badge').textContent = frenchText.aboutBadge;
+        document.getElementById('about-title').textContent = frenchText.aboutTitle;
+        document.getElementById('mission-title').textContent = frenchText.missionTitle;
+        document.getElementById('mission-text').textContent = frenchText.missionText;
+        document.getElementById('vision-title').textContent = frenchText.visionTitle;
+        document.getElementById('vision-text').textContent = frenchText.visionText;
+        document.getElementById('philosophy-title').textContent = frenchText.philosophyTitle;
+        document.getElementById('philosophy-text').textContent = frenchText.philosophyText;
+        document.getElementById('academics-badge').textContent = frenchText.academicsBadge;
+        document.getElementById('academics-title').textContent = frenchText.academicsTitle;
+        document.getElementById('life-badge').textContent = frenchText.lifeBadge;
+        document.getElementById('life-title').textContent = frenchText.lifeTitle;
+        document.getElementById('facilities-badge').textContent = frenchText.facilitiesBadge;
+        document.getElementById('facilities-title').textContent = frenchText.facilitiesTitle;
+        document.getElementById('gallery-badge').textContent = frenchText.galleryBadge;
+        document.getElementById('gallery-title').textContent = frenchText.galleryTitle;
+        document.getElementById('admissions-badge').textContent = frenchText.admissionsBadge;
+        document.getElementById('admissions-title').textContent = frenchText.admissionsTitle;
+        document.getElementById('contact-badge').textContent = frenchText.contactBadge;
+        document.getElementById('contact-title').textContent = frenchText.contactTitle;
+        document.getElementById('footer-text').textContent = frenchText.footerText;
+        document.getElementById('footer-phone').textContent = frenchText.footerPhone;
+        document.getElementById('footer-email').textContent = frenchText.footerEmail;
+        document.getElementById('footer-address').textContent = frenchText.footerAddress;
+        document.getElementById('footer-copyright').textContent = frenchText.footerCopyright;
+        document.getElementById('footer-prototype').textContent = frenchText.footerPrototype;
+        // Update footer links
+        document.getElementById('footer-home-link').textContent = frenchText.footerHomeLink;
+        document.getElementById('footer-about-link').textContent = frenchText.footerAboutLink;
+        document.getElementById('footer-academics-link').textContent = frenchText.footerAcademicsLink;
+        document.getElementById('footer-life-link').textContent = frenchText.footerLifeLink;
+        document.getElementById('footer-facilities-link').textContent = frenchText.footerFacilitiesLink;
+        document.getElementById('footer-gallery-link').textContent = frenchText.footerGalleryLink;
+        document.getElementById('footer-admissions-link').textContent = frenchText.footerAdmissionsLink;
+        document.getElementById('footer-contact-link').textContent = frenchText.footerContactLink;
+      }
+    }
+
+    // Initialize with English
+    document.addEventListener('DOMContentLoaded', function() {
+      setLanguage('en');
+    });
+  </script>
+</body>
+</html>
