@@ -1,7 +1,6 @@
-local_backend: true
-
 backend:
-  name: git-gateway
+  name: turbo-github
+  turbo_site_id: 0ebe8988-db7d-48d3-af96-eea9d2f459a9
   branch: main
 
 media_folder: "images/gallery"
