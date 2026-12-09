@@ -23,6 +23,16 @@ collections:
         name: "image"
         widget: "image"
 
+      - label: "Gallery Category"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "School life", value: "school" }
+          - { label: "Activities", value: "activities" }
+          - { label: "Events", value: "events" }
+          - { label: "Learning", value: "learning" }
+        default: "school"
+
       - label: "Caption"
         name: "caption"
         widget: "text"
@@ -31,3 +41,85 @@ collections:
       - label: "Date"
         name: "date"
         widget: "datetime"
+
+  - name: "events"
+    label: "Events & Announcements"
+    label_singular: "Event or Announcement"
+    folder: "content/events"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    media_folder: "/images/events"
+    public_folder: "/images/events"
+    summary: "{{title}} ({{type}})"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Title (French, optional)", name: "title_fr", widget: "string", required: false }
+      - label: "Type"
+        name: "type"
+        widget: "select"
+        options:
+          - { label: "Event", value: "event" }
+          - { label: "Announcement", value: "announcement" }
+          - { label: "News", value: "news" }
+        default: "event"
+      - { label: "Date and Time", name: "date", widget: "datetime", hint: "For an event, this is when it happens. Upcoming events are listed first; after the date passes they move to the news list." }
+      - { label: "Location", name: "location", widget: "string", required: false }
+      - { label: "Cover Photo", name: "image", widget: "image", required: false }
+      - { label: "Short Summary", name: "summary", widget: "text", required: false, hint: "One or two sentences shown on the card." }
+      - { label: "Short Summary (French, optional)", name: "summary_fr", widget: "text", required: false }
+      - { label: "Full Details", name: "body", widget: "text", required: false, hint: "Leave a blank line between paragraphs." }
+      - { label: "Full Details (French, optional)", name: "body_fr", widget: "text", required: false }
+      - { label: "Show on the website", name: "published", widget: "boolean", default: true }
+
+  - name: "staff"
+    label: "Staff"
+    label_singular: "Staff Member"
+    folder: "content/staff"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    media_folder: "/images/staff"
+    public_folder: "/images/staff"
+    summary: "{{name}} - {{role}}"
+    fields:
+      - { label: "Full Name", name: "name", widget: "string" }
+      - { label: "Role", name: "role", widget: "string", hint: "For example: Deputy Headmistress, Teacher of Biology." }
+      - { label: "Role (French, optional)", name: "role_fr", widget: "string", required: false }
+      - { label: "Photo", name: "photo", widget: "image", required: false }
+      - { label: "Short Biography", name: "bio", widget: "text", required: false }
+      - { label: "Short Biography (French, optional)", name: "bio_fr", widget: "text", required: false }
+      - { label: "Display Order", name: "order", widget: "number", value_type: "int", min: 0, default: 100, hint: "Smaller numbers appear first." }
+      - { label: "Show on the website", name: "published", widget: "boolean", default: true }
+
+  - name: "site"
+    label: "Site Content"
+    media_folder: "/images/site"
+    public_folder: "/images/site"
+    files:
+      - name: "settings"
+        label: "Homepage, Welcome & Contact"
+        file: "content/site/settings.json"
+        format: "json"
+        fields:
+          - { label: "Notice Banner (top of every page)", name: "notice", widget: "string", required: false, hint: "Leave empty for no banner. Example: Admissions are open. Call the school for details." }
+          - { label: "Notice Banner (French)", name: "notice_fr", widget: "string", required: false }
+          - { label: "Homepage Cover Photo", name: "hero_image", widget: "image", required: false, hint: "Landscape photo works best. Leave empty to keep the current one." }
+          - { label: "Cover Photo Description", name: "hero_image_alt", widget: "string", required: false, hint: "Describe the photo for visually impaired visitors." }
+          - { label: "Homepage Introduction", name: "hero_lead", widget: "text", required: false }
+          - { label: "Homepage Introduction (French)", name: "hero_lead_fr", widget: "text", required: false }
+          - { label: "Headmistress Name", name: "headmistress_name", widget: "string", required: false }
+          - { label: "Headmistress Photo", name: "headmistress_photo", widget: "image", required: false }
+          - { label: "Welcome Quote", name: "welcome_quote", widget: "string", required: false }
+          - { label: "Welcome Quote (French)", name: "welcome_quote_fr", widget: "string", required: false }
+          - { label: "Welcome Message", name: "welcome_message", widget: "text", required: false, hint: "Leave a blank line between paragraphs." }
+          - { label: "Welcome Message (French)", name: "welcome_message_fr", widget: "text", required: false }
+          - { label: "Admissions Text", name: "admissions_text", widget: "text", required: false }
+          - { label: "Admissions Text (French)", name: "admissions_text_fr", widget: "text", required: false }
+          - { label: "Phone Number", name: "phone", widget: "string", required: false, hint: "Include the country code, for example +250 788 000 000." }
+          - { label: "Email Address", name: "email", widget: "string", required: false }
+          - { label: "Address Line", name: "address", widget: "string", required: false }
+          - { label: "Contact Note", name: "contact_note", widget: "text", required: false }
+          - { label: "Contact Note (French)", name: "contact_note_fr", widget: "text", required: false }
